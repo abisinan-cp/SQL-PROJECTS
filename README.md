@@ -41,4 +41,4 @@
 - **Pizza Place:** load the `pizza_place` database first, then run the queries (MySQL 8.0 or later).
 
 ## 📬 Connect
-[GitHub](https://github.com/abisinan-cp) · [Email](mailto:abisinan.cp@gmail.com)
+ · [LinkedIn](https://www.linkedin.com/in/abisinan-cp)· [Email](mailto:abisinan.cp@gmail.com)
