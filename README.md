@@ -7,7 +7,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge)
 
-![Uploading sql pro.gif…]()
+<img width="800" height="340" alt="sql-pro" src="https://github.com/user-attachments/assets/1a5789d2-378e-4ebd-8cb9-0a2eed1d3114" />
 
 </div>
 
